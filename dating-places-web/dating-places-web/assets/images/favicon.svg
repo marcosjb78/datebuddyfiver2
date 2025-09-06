@@ -1,0 +1,9 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Purple heart (bottom, larger) -->
+  <path d="M16 28C16 28 4 20 4 12C4 9.33333 5.33333 7 8 7C10.6667 7 12 9.33333 12 12C12 9.33333 13.3333 7 16 7C18.6667 7 20 9.33333 20 12C20 9.33333 21.3333 7 24 7C26.6667 7 28 9.33333 28 12C28 20 16 28 16 28Z" fill="#8B5CF6" stroke="#8B5CF6" stroke-width="0.5"/>
+  
+  <!-- Pink heart (top, smaller, tilted, offset) -->
+  <g transform="translate(16.1, 6.25) rotate(15) scale(0.75)">
+    <path d="M0 8C0 8 -4 4 -4 0C-4 -1.33333 -3.33333 -2.66667 -2 -2.66667C-0.666667 -2.66667 0 -1.33333 0 0C0 -1.33333 0.666667 -2.66667 2 -2.66667C3.33333 -2.66667 4 -1.33333 4 0C4 4 0 8 0 8Z" fill="#EC4899" stroke="#EC4899" stroke-width="0.5"/>
+  </g>
+</svg>

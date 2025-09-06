@@ -1,0 +1,75 @@
+[[redirects]]
+  from = "/location/*"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/terms-of-use"
+  to = "/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[build]
+command = "npm run build:web:prod"
+publish = "dist"
+
+# Headers to prevent cookie and CORS issues
+[[headers]]
+for = "/*"
+[headers.values]
+X-Frame-Options = "DENY"
+X-Content-Type-Options = "nosniff"
+Referrer-Policy = "strict-origin-when-cross-origin"
+Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+Cache-Control = "public, max-age=3600"
+Access-Control-Allow-Origin = "*"
+Access-Control-Allow-Methods = "GET, POST, PUT, DELETE, OPTIONS"
+Access-Control-Allow-Headers = "Content-Type, Authorization"
+Set-Cookie = "SameSite=None; Secure"
+
+# Specific headers for API routes
+[[headers]]
+for = "/verify-recaptcha"
+[headers.values]
+Access-Control-Allow-Origin = "*"
+Access-Control-Allow-Methods = "POST, OPTIONS"
+Access-Control-Allow-Headers = "Content-Type"
+Cache-Control = "no-store, no-cache, must-revalidate"
+
+# Environment variables for build process
+[build.environment]
+EXPO_PUBLIC_GOOGLE_PLACES_API_KEY = "AIzaSyAvO5nflTLcQgUqrKI10HhM4vFeQMKiA5g"
+EXPO_PUBLIC_GOOGLE_GEOCODING_API_KEY = "AIzaSyCoivMw9M0KYvesWkZHiWUUhjX9KfCyYIc"
+EXPO_PUBLIC_SUPABASE_URL = "https://canvnytdwlyhigemiysl.supabase.co"
+EXPO_PUBLIC_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNhbnZueXRkd2x5aGlnZW1peXNsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTA1MTM1MTIsImV4cCI6MjA2NjA4OTUxMn0.TgEEec2-rjaDRICV_7Obz4J4hZAfMJpND04qx1LjK8c"
+EXPO_PUBLIC_RECAPTCHA_SITE_KEY = "6Le233IrAAAAAJ5cmXoYpZoPNTn1b9bB2Bm36N1-"
+EXPO_PUBLIC_RECAPTCHA_SECRET_KEY = "6Le233IrAAAAAF6tJfGzKW6Z132jkA_6JjYPyTgz"
+
+# Context-specific environment variables
+[context.production.environment]
+EXPO_PUBLIC_GOOGLE_PLACES_API_KEY = "AIzaSyAvO5nflTLcQgUqrKI10HhM4vFeQMKiA5g"
+EXPO_PUBLIC_GOOGLE_GEOCODING_API_KEY = "AIzaSyCoivMw9M0KYvesWkZHiWUUhjX9KfCyYIc"
+EXPO_PUBLIC_SUPABASE_URL = "https://canvnytdwlyhigemiysl.supabase.co"
+EXPO_PUBLIC_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNhbnZueXRkd2x5aGlnZW1peXNsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTA1MTM1MTIsImV4cCI6MjA2NjA4OTUxMn0.TgEEec2-rjaDRICV_7Obz4J4hZAfMJpND04qx1LjK8c"
+EXPO_PUBLIC_RECAPTCHA_SITE_KEY = "6Le233IrAAAAAJ5cmXoYpZoPNTn1b9bB2Bm36N1-"
+EXPO_PUBLIC_RECAPTCHA_SECRET_KEY = "6Le233IrAAAAAF6tJfGzKW6Z132jkA_6JjYPyTgz"
+
+[context.deploy-preview.environment]
+EXPO_PUBLIC_GOOGLE_PLACES_API_KEY = "AIzaSyAvO5nflTLcQgUqrKI10HhM4vFeQMKiA5g"
+EXPO_PUBLIC_GOOGLE_GEOCODING_API_KEY = "AIzaSyCoivMw9M0KYvesWkZHiWUUhjX9KfCyYIc"
+EXPO_PUBLIC_SUPABASE_URL = "https://canvnytdwlyhigemiysl.supabase.co"
+EXPO_PUBLIC_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNhbnZueXRkd2x5aGlnZW1peXNsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTA1MTM1MTIsImV4cCI6MjA2NjA4OTUxMn0.TgEEec2-rjaDRICV_7Obz4J4hZAfMJpND04qx1LjK8c"
+EXPO_PUBLIC_RECAPTCHA_SITE_KEY = "6Le233IrAAAAAJ5cmXoYpZoPNTn1b9bB2Bm36N1-"
+EXPO_PUBLIC_RECAPTCHA_SECRET_KEY = "6Le233IrAAAAAF6tJfGzKW6Z132jkA_6JjYPyTgz"
+
+[context.branch-deploy.environment]
+EXPO_PUBLIC_GOOGLE_PLACES_API_KEY = "AIzaSyAvO5nflTLcQgUqrKI10HhM4vFeQMKiA5g"
+EXPO_PUBLIC_GOOGLE_GEOCODING_API_KEY = "AIzaSyCoivMw9M0KYvesWkZHiWUUhjX9KfCyYIc"
+EXPO_PUBLIC_SUPABASE_URL = "https://canvnytdwlyhigemiysl.supabase.co"
+EXPO_PUBLIC_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNhbnZueXRkd2x5aGlnZW1peXNsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTA1MTM1MTIsImV4cCI6MjA2NjA4OTUxMn0.TgEEec2-rjaDRICV_7Obz4J4hZAfMJpND04qx1LjK8c"
+EXPO_PUBLIC_RECAPTCHA_SITE_KEY = "6Le233IrAAAAAJ5cmXoYpZoPNTn1b9bB2Bm36N1-"
+EXPO_PUBLIC_RECAPTCHA_SECRET_KEY = "6Le233IrAAAAAF6tJfGzKW6Z132jkA_6JjYPyTgz"

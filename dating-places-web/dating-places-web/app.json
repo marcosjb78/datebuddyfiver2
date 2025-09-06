@@ -1,0 +1,88 @@
+{
+  "expo": {
+    "name": "Dating Places",
+    "slug": "dating-places-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "datingplaces",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": false,
+    "splash": {
+      "image": "./assets/images/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#8B5CF6"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.datingplaces.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Dating Places needs location access to find amazing dating places near you and help you navigate to them.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Dating Places needs location access to find amazing dating places near you and help you navigate to them.",
+        "NSCameraUsageDescription": "Dating Places needs camera access to let you take photos for your profile picture.",
+        "NSPhotoLibraryUsageDescription": "Dating Places needs photo library access to let you choose photos for your profile picture.",
+        "CFBundleDisplayName": "Dating Places"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon.png",
+        "backgroundColor": "#8B5CF6"
+      },
+      "package": "com.datingplaces.app",
+      "versionCode": 1,
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png",
+      "build": {
+        "babel": {
+          "include": ["@supabase/supabase-js"]
+        }
+      }
+    },
+    "plugins": [
+      "expo-font", 
+      "expo-web-browser",
+      "expo-location",
+      "expo-image-picker",
+      [
+        "expo-router",
+        {
+          "origin": false
+        }
+      ],
+      [
+        "expo-dev-client",
+        {
+          "addGeneratedScheme": false
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "EXPO_PUBLIC_GOOGLE_PLACES_API_KEY": "AIzaSyAvO5nflTLcQgUqrKI10HhM4vFeQMKiA5g",
+      "EXPO_PUBLIC_GOOGLE_GEOCODING_API_KEY": "AIzaSyCoivMw9M0KYvesWkZHiWUUhjX9KfCyYIc",
+      "EXPO_PUBLIC_REVENUECAT_API_KEY": "your_revenuecat_api_key_here",
+      "EXPO_PUBLIC_SUPABASE_URL": "https://canvnytdwlyhigemiysl.supabase.co",
+      "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNhbnZueXRkd2x5aGlnZW1peXNsIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTA1MTM1MTIsImV4cCI6MjA2NjA4OTUxMn0.TgEEec2-rjaDRICV_7Obz4J4hZAfMJpND04qx1LjK8c",
+      "eas": {
+        "projectId": "your-eas-project-id"
+      }
+    }
+  }
+}

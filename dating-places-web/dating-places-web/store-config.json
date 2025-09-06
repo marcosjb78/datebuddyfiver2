@@ -1,0 +1,31 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "info": {
+      "en-US": {
+        "title": "Dating Places - Find Perfect Dating Places",
+        "subtitle": "Discover Amazing Dating Locations",
+        "description": "Dating Places helps couples discover amazing dating places based on their preferences and location. Find romantic restaurants, fun activities, beautiful parks, and entertainment venues perfect for memorable dates.\n\nFeatures:\n• Smart location-based search\n• Personalized recommendations\n• Save favorite places\n• Get directions to any location\n• Trip planning for multiple locations\n• Beautiful, intuitive interface\n\nWhether you're planning a first date, anniversary dinner, or just want to explore new places together, Dating Places makes it easy to find the perfect place for any occasion.\n\nDownload now and start discovering amazing dating locations near you!",
+        "keywords": "dating,dating places,romantic,restaurants,couples,activities,date ideas,romance,love,relationship",
+        "marketingUrl": "https://datingplaces.1tr.app",
+        "supportUrl": "https://datingplaces.1tr.app/support",
+        "privacyPolicyUrl": "https://datingplaces.1tr.app/privacy-policy"
+      }
+    },
+    "categories": ["LIFESTYLE", "TRAVEL"],
+    "advisory": {
+      "ageRating": "17+",
+      "advisories": ["MATURE_SUGGESTIVE_THEMES"]
+    }
+  },
+  "google": {
+    "info": {
+      "en-US": {
+        "title": "Dating Places - Find Perfect Dating Places",
+        "shortDescription": "Discover amazing dating locations and plan perfect romantic experiences together.",
+        "fullDescription": "Dating Places is the ultimate app for couples looking to discover amazing dating places and create memorable experiences together. Whether you're planning a first date, anniversary celebration, or just want to explore new places, Dating Places makes it easy to find the perfect location.\n\n🌟 KEY FEATURES:\n• Smart Location Search - Find dating places based on your preferences and location\n• Personalized Recommendations - Get suggestions tailored to your interests\n• Save Favorites - Keep track of your favorite places for future dates\n• Trip Planning - Plan multi-location date adventures\n• Real Directions - Get turn-by-turn directions to any location\n• Beautiful Interface - Enjoy a clean, intuitive design\n\n💕 PERFECT FOR:\n• First dates and getting to know each other\n• Anniversary celebrations and special occasions\n• Weekend adventures and exploring new areas\n• Spontaneous date nights\n• Long-term couples looking for fresh ideas\n\n🎯 DISCOVER:\n• Romantic restaurants with intimate atmospheres\n• Fun activities and entertainment venues\n• Beautiful parks and outdoor spaces\n• Unique local attractions and hidden gems\n• Waterfront dining and scenic places\n• Cultural experiences and museums\n\nDating Places takes the guesswork out of date planning. Simply set your preferences, choose your location, and discover amazing places that are perfect for creating lasting memories together.\n\nDownload Dating Places today and start exploring the best dating locations in your area!"
+      }
+    },
+    "category": "LIFESTYLE"
+  }
+}
