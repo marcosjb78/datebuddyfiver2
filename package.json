@@ -2,5 +2,4 @@
      "lint": "npx expo lint",
 -    "prebuild": "npx expo prebuild",
     "prebuild": "NODE_OPTIONS=--max-old-space-size=4096 npx expo prebuild",
-+    "prebuild": "NODE_OPTIONS=--max-old-space-size=4096 npx expo prebuild",
      "ios": "npx expo run:ios",
