@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find perfect dating places near you with Dating Places. Discover romantic restaurants, fun activities, and amazing locations for memorable dates.">
+  <meta name="keywords" content="dating places, romantic restaurants, date ideas, couples activities, dating locations, romantic places, date planning">
+  <meta name="author" content="Dating Places App">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://datingplaces.1tr.app/">
+  <meta property="og:title" content="Dating Places - Find Perfect Dating Places">
+  <meta property="og:description" content="Discover amazing dating locations with Dating Places. Search for romantic restaurants, fun activities, parks, and entertainment venues near you.">
+  <meta property="og:image" content="https://datingplaces.1tr.app/assets/images/icon.png">
+  <meta property="og:site_name" content="Dating Places App">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://datingplaces.1tr.app/">
+  <meta property="twitter:title" content="Dating Places - Find Perfect Dating Places">
+  <meta property="twitter:description" content="Discover amazing dating locations with Dating Places. Search for romantic restaurants, fun activities, parks, and entertainment venues near you.">
+  <meta property="twitter:image" content="https://datingplaces.1tr.app/assets/images/icon.png">
+  
+  <!-- PWA -->
+  <meta name="theme-color" content="#8B5CF6">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Dating Places">
+  
+  <title>Dating Places - Find Perfect Dating Places Near You</title>
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/images/icon.png">
+  
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://datingplaces.1tr.app/">
+  
+  <!-- Preconnect to external domains for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://images.pexels.com">
+  <link rel="preconnect" href="https://places.googleapis.com">
+  
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Dating Places App",
+    "description": "Find perfect dating places near you with Dating Places. Discover romantic restaurants, fun activities, and amazing locations for memorable dates.",
+    "url": "https://datingplaces.1tr.app",
+    "applicationCategory": "LifestyleApplication",
+    "operatingSystem": "Web, iOS, Android",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Dating Places App"
+    }
+  }
+  </script>
+  
+  <style>
+    /* Loading screen styles */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+      color: white;
+      overflow: hidden;
+    }
+    
+    #loading-screen {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 100%);
+    }
+    
+    .logo {
+      font-size: 2.5rem;
+      font-weight: bold;
+      margin-bottom: 2rem;
+      text-align: center;
+    }
+    
+    .logo .dating {
+      color: #FFFFFF;
+    }
+    
+    .logo .places {
+      color: #FDE68A;
+    }
+    
+    .spinner {
+      width: 40px;
+      height: 40px;
+      border: 3px solid rgba(255, 255, 255, 0.3);
+      border-top: 3px solid white;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+      margin-bottom: 1rem;
+    }
+    
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    
+    .loading-text {
+      font-size: 1.1rem;
+      opacity: 0.9;
+      text-align: center;
+    }
+    
+    .loading-subtext {
+      font-size: 0.9rem;
+      opacity: 0.7;
+      margin-top: 0.5rem;
+      text-align: center;
+    }
+    
+    /* Hide the app container initially */
+    #root {
+      display: none;
+    }
+    
+    /* Show app when loaded */
+    body.loaded #loading-screen {
+      display: none;
+    }
+    
+    body.loaded #root {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="logo">
+      <span class="dating">Dating</span><span class="places">Places</span>
+    </div>
+    <div class="spinner"></div>
+    <div class="loading-text">Finding amazing dating places...</div>
+    <div class="loading-subtext">Please wait while we load the app</div>
+  </div>
+  
+  <!-- App Container -->
+  <div id="root"></div>
+  
+  <!-- Framework Ready Script -->
+  <script>
+    // Signal that the framework is ready
+    window.frameworkReady = function() {
+      document.body.classList.add('loaded');
+    };
+    
+    // Fallback: Remove loading screen after 10 seconds
+    setTimeout(() => {
+      document.body.classList.add('loaded');
+    }, 10000);
+    
+    // Handle app loading errors
+    window.addEventListener('error', (event) => {
+      console.error('App loading error:', event.error);
+      document.getElementById('loading-screen').innerHTML = `
+        <div class="logo">
+          <span class="dating">Dating</span><span class="places">Places</span>
+        </div>
+        <div style="text-align: center; margin-top: 2rem;">
+          <div style="font-size: 1.2rem; margin-bottom: 1rem;">⚠️ Loading Error</div>
+          <div style="font-size: 0.9rem; opacity: 0.8;">Please refresh the page to try again</div>
+        </div>
+      `;
+    });
+  </script>
+</body>
+</html>
