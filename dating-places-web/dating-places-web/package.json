@@ -14,7 +14,6 @@
     "deploy:web": "node scripts/deploy-web.js",
     "submit:ios": "eas submit --platform ios --profile production",
     "submit:android": "eas submit --platform android --profile production",
-    "lint": "npx expo lint",
     "prebuild": "npx expo prebuild",
     "ios": "npx expo run:ios",
     "android": "npx expo run:android",
